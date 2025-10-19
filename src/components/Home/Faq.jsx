@@ -66,10 +66,11 @@ const faqData = [
   },
 ];
 
-const PlusIcon = () => (
+const PlusIcon = ({ isOpen }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className="h-8 w-8 text-white"
+    className={`h-8 w-8 text-white transform transition-transform duration-300 ${isOpen ? "rotate-45" : ""
+      }`}
     fill="none"
     viewBox="0 0 24 24"
     stroke="currentColor"
@@ -79,10 +80,11 @@ const PlusIcon = () => (
   </svg>
 );
 
-const ArrowDownIcon = () => (
+const ArrowIcon = ({ isOpen }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
-    className="h-4 w-4 text-white"
+    className={`h-4 w-4 text-white transform transition-transform duration-300 ${isOpen ? "rotate-180" : ""
+      }`}
     fill="none"
     viewBox="0 0 24 24"
     stroke="currentColor"
@@ -93,6 +95,7 @@ const ArrowDownIcon = () => (
 );
 
 function Faq() {
+  const [globalOpen, setGlobalOpen] = useState(false);
   const [openIndex, setOpenIndex] = useState(null);
 
   const handleToggle = (index) => {
@@ -100,9 +103,9 @@ function Faq() {
   };
 
   return (
-    <div className="relative md:max-w-sm mx-auto w-full h-[1200px]">
+    <div className="relative md:max-w-sm mx-auto w-full">
       {/* --- Header --- */}
-      <div className="bg-gradient-to-r from-[#676058] to-[#b9b1a8] px-6 pt-6 pb-10">
+      <div className="bg-gradient-to-r from-[#676058] to-[#b9b1a8] px-6 pt-6 pb-10 relative">
         <div className="container mx-auto flex justify-between items-start">
           <div>
             <h1 className="text-3xl font-medium text-white leading-[1]">
@@ -116,15 +119,22 @@ function Faq() {
               yang kerap muncul.
             </p>
           </div>
-          <div className="bg-white/30 rounded-full p-2 mt-6">
-            <PlusIcon />
-          </div>
+          <button
+            onClick={() => setGlobalOpen(!globalOpen)}
+            className="bg-white/30 rounded-full p-2 mt-6 transition-transform duration-300 hover:scale-105"
+          >
+            <PlusIcon isOpen={globalOpen} />
+          </button>
         </div>
       </div>
 
       {/* --- FAQ List --- */}
-      <div className="-my-20 rounded-t-2xl relative z-0 px-5 py-16">
-        <div className="max-w-3xl mx-auto space-y-4">
+      <div
+        className={`relative z-20 transition-all duration-700 ease-in-out overflow-hidden ${globalOpen ? "max-h-[2000px] opacity-100 py-10" : "max-h-0 opacity-0 py-0"
+          }`}
+      >
+
+        <div className="max-w-3xl mx-auto space-y-4 px-5 pb-12 -my-6">
           {faqData.map((faq, index) => (
             <div
               key={index}
@@ -137,24 +147,19 @@ function Faq() {
                 <span className="font-semibold text-[16px] text-black pr-3">
                   {faq.question}
                 </span>
-                <div
-                  className={`transform transition-transform duration-300 ${
-                    openIndex === index ? "-rotate-180" : ""
-                  }`}
-                >
-                  <div className="bg-[#003150] rounded-full p-1">
-                    <ArrowDownIcon className='' />
-                  </div>
+                <div className="bg-[#003150] rounded-full p-1">
+                  <ArrowIcon isOpen={openIndex === index} />
                 </div>
               </button>
 
               {/* Answer */}
               <div
-                className={`overflow-hidden transition-all duration-500 ease-in-out ${
-                  openIndex === index ? "max-h-screen" : "max-h-0"
-                }`}
+                className={`overflow-hidden transition-all duration-500 ease-in-out ${openIndex === index ? "max-h-screen" : "max-h-0"
+                  }`}
               >
-                <p className="px-3 py-2 pt-0 text-black/90 text-[12px]">{faq.answer}</p>
+                <p className="px-3 py-2 pt-0 text-black/90 text-[12px]">
+                  {faq.answer}
+                </p>
               </div>
             </div>
           ))}

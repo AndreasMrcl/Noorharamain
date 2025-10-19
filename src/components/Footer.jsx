@@ -7,7 +7,7 @@ const Footer = () => {
             {/* BUTTON */}
             <a href="#home">
             <div className="absolute -top-10 right-6">
-                <div className="bg-[#A99784] shadow-xl p-2 py-4 rounded-[20px]">
+                <div className="bg-gradient-to-b from-[#676058] to-[#b9b1a8] shadow-xl p-2 py-4 rounded-[20px]">
                     <FaArrowUp className="w-10 h-10 text-white" />
                 </div>
             </div>

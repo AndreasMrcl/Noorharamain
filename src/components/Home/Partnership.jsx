@@ -148,7 +148,7 @@ function Partnership() {
         </p>
         <h2 className="text-lg font-medium text-black mt-10">
           Saatnya Bergabung Program Kemitraan Bersama
-          <span className="text-[#00659EFF] font-bold">Noor Haromain</span>
+          <span className="text-[#00659EFF] font-bold"> Noor Haromain</span>
         </h2>
         <div className="mt-5">
           <a href="https://api.whatsapp.com/send/?phone=6282221115772&text&type=phone_number&app_absent=0">
