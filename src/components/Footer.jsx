@@ -28,7 +28,7 @@ const Footer = () => {
                         </a>
                     </div>
                     <div className="p-1 border rounded-[10px]">
-                        <a href="">
+                        <a href="mailto:noorharamainservices@gmail.com">
                             <h1 className="px-6 text-white text-[12px]">Mail</h1>
                         </a>
                     </div>
