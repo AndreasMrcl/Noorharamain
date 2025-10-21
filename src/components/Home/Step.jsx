@@ -23,7 +23,7 @@ const timelineData = [
     imageSrc: Img3,
     title: "Kepulangan ke Indonesia & Pengajuan Tasreh Haji",
     description:
-      "Setelah Iqamah telah aktif dalam sistem proses pengajuan Tasreh Haji dilakukan melalui sistem resmi Nusuk",
+      "Setelah Iqamah telah aktif dalam sistem proses pengajuan Tasreh Haji dilakukan melalui sistem resmi Nusuk.",
   },
   {
     imageSrc: Img4,

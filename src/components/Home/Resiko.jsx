@@ -64,7 +64,7 @@ function Resiko() {
                       className="text-4xl font-[680] leading-tight"
                       variants={textVariant}
                     >
-                      Resiko Jika Haji
+                      Risiko Jika Haji
                     </motion.h1>
                     <motion.h1
                       className="text-4xl font-[680] leading-tight"

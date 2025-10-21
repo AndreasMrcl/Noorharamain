@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 import { FaArrowUp } from "react-icons/fa6";
 
 // Varian animasi untuk konten di dalam
@@ -6,12 +6,12 @@ const contentContainerVariant = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
-    transition: { staggerChildren: 0.1, delayChildren: 0.2 }
-  }
+    transition: { staggerChildren: 0.1, delayChildren: 0.2 },
+  },
 };
 const contentItemVariant = {
   hidden: { opacity: 0, y: 15 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: 'easeOut' } }
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
 };
 
 function AboutDakhili({ onToggle }) {
@@ -35,28 +35,61 @@ function AboutDakhili({ onToggle }) {
         animate="visible"
       >
         <div className="py-6 text-center">
-          <motion.p variants={contentItemVariant} className="font-semibold text-[16px]">
+          <motion.p
+            variants={contentItemVariant}
+            className="font-semibold text-[16px]"
+          >
             Menurut HIMPUH pada website resminya,
           </motion.p>
           <div className="space-y-3 leading-relaxed mt-4">
-            <motion.p variants={contentItemVariant} className="font-light text-[12px]">
-              Ada <strong className="font-semibold">3 jenis</strong> haji tanpa antri yang sah dan resmi sesuai aturan Pemerintah Arab Saudi, masing-masing memiliki ketentuan.
+            <motion.p
+              variants={contentItemVariant}
+              className="font-light text-[12px]"
+            >
+              Ada <strong className="font-semibold">3 jenis</strong> haji tanpa
+              antri yang sah dan resmi sesuai aturan Pemerintah Arab Saudi,
+              masing-masing memiliki ketentuan.
             </motion.p>
             <motion.div variants={contentItemVariant}>
               <h3 className="font-semibold text-[16px] mb-1">Haji Mujamalah</h3>
-              <p className="font-light text-[12px]">Program haji yang menggunakan visa undangan langsung dari pemerintah Arab Saudi...</p>
+              <p className="font-light text-[12px]">
+                Program haji yang menggunakan visa undangan langsung dari
+                Pemerintah Arab Saudi, di luar kuota resmi yang diberikan pada
+                Indonesia. Istilah ini sering disebut Haji Furoda dan
+                memungkinkan jamaah haji untuk berangkat tanpa perlu mengantri
+                seperti pada Haji Reguler atau Haji Plus.
+              </p>
             </motion.div>
-            <motion.hr variants={contentItemVariant} className="mx-24 border-white/20" />
+            <motion.hr
+              variants={contentItemVariant}
+              className="mx-24 border-white/20"
+            />
             <motion.div variants={contentItemVariant}>
               <h3 className="font-semibold text-[16px] mb-1">Haji Furoda</h3>
-              <p className="font-light text-[12px]">Haji Furoda adalah program haji yang menggunakan visa undangan langsung...</p>
+              <p className="font-light text-[12px]">
+                Haji Furoda adalah program haji yang menggunakan visa undangan
+                langsung dari Pemerintah Kerajaan Arab Saudi, di luar kuota Haji
+                Reguler yang dikelola Pemerintah Indonesia.
+              </p>
             </motion.div>
-            <motion.hr variants={contentItemVariant} className="mx-24 border-white/20" />
+            <motion.hr
+              variants={contentItemVariant}
+              className="mx-24 border-white/20"
+            />
             <motion.div variants={contentItemVariant}>
               <h3 className="font-semibold text-[16px] mb-1">Haji Dakhili</h3>
-              <p className="font-light text-[12px]">Haji dakhili ini adalah jalur haji buat mereka yang sudah terdaftar sebagai penduduk Saudi...</p>
+              <p className="font-light text-[12px]">
+                Haji Dakhili ini adalah jalur haji buat mereka yang sudah
+                terdaftar sebagai penduduk Saudi maupun ekspatriat baik itu
+                berprofesi sebagai pekerja, pelajar, istri atau apapun dengan
+                ketentuan pasti terdaftar sebagai penduduk resmi Saudi. Hal ini
+                ditandai dengan bukti memiliki Iqamah atau Izin Tinggal yang sah.
+              </p>
             </motion.div>
-            <motion.p variants={contentItemVariant} className="text-[8px] text-center opacity-60 pt-4">
+            <motion.p
+              variants={contentItemVariant}
+              className="text-[8px] text-center opacity-60 pt-4"
+            >
               source: www.himpuh.or.id
             </motion.p>
           </div>

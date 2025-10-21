@@ -42,7 +42,7 @@ function Apa() {
           className="text-4xl font-[680] leading-tight"
           variants={useVariants ? itemVariant : {}}
         >
-          Apa itu Haji
+          Apa Itu Haji
         </motion.h1>
         <motion.h1
           className="text-4xl font-[680] leading-tight"

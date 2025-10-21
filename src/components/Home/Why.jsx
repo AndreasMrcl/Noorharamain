@@ -22,7 +22,7 @@ const featuresData = [
   },
   {
     title: "Jaminan Harga Terbaik",
-    description: "Ada Harga, Ada Rupa. Jaminan harga terbaik di kelasnya.",
+    description: "Ada harga, ada rupa. Jaminan harga terbaik di kelasnya.",
   },
   {
     title: "Syarikah Resmi",
@@ -87,7 +87,7 @@ function Why({ onToggle }) {
             Daftar? <span className="text-[#C1B5A5]">Free Umroh!</span>
           </h3>
           <p className="text-xs text-white/80 mt-1">
-            Gratis Umroh tanpa perlu bayar biaya tambahan.
+            Gratis umrah tanpa perlu bayar biaya tambahan.
           </p>
         </div>
       </div>

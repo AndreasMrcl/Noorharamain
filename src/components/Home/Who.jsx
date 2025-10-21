@@ -53,7 +53,7 @@ function Who() {
                 >
 
                     <motion.h1 className="text-4xl font-[650]" variants={textVariant}>
-                        Siapa Kami
+                        Siapa kami?
                     </motion.h1>
 
                     <motion.p className="text-sm leading-relaxed font-light" variants={textVariant}>
@@ -62,7 +62,7 @@ function Who() {
                         layanan spiritual bagi masyarakat supaya dapat
                         melaksanakan program haji melalui sistem
                         <span className="font-bold"> resmi </span>kerajaan Arab Saudi
-                        <span className="font-bold"> (Nusuk)</span>
+                        <span className="font-bold"> (Nusuk).</span>
                     </motion.p>
                 </motion.div>
             </div>

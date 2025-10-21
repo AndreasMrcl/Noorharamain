@@ -60,7 +60,7 @@ const data = [
       "Tanpa Masa Tunggu",
       "Fasilitas Bervariasi, Umumnya Premium",
       "Harga Sangat Tinggi",
-      "Visa Terbit Paling Terakhir / Beresiko Visa Tidak Terbit",
+      "Visa Terbit Paling Terakhir/Berisiko Visa Tidak Terbit",
     ],
 
     gradient:
@@ -123,10 +123,10 @@ function TypeHaji({ onToggle }) {
               <div
                 className={`rounded-2xl py-6 h-full flex flex-col text-center ${card.gradient} ${card.text} ${card.borderAndShadow}`}
               >
-                <h3 className="text-center h-10 font-light text-[13px] mb-6 leading-tight">
+                <h3 className="text-center h-10 text-[13px] mb-6 leading-tight">
                   {card.title === "Haji Furoda (Mujamalah)" ? (
                     <>
-                      Haji
+                      Haji{" "}
                       <span className="font-semibold">
                         Furoda <br />
                         <span className="text-[13px]">(Mujamalah)</span>
@@ -141,14 +141,14 @@ function TypeHaji({ onToggle }) {
                     </>
                   )}
                 </h3>
-                <ul className="space-y-3 leading-tight text-[10px] p-[3px] font-light">
+                <ul className="space-y-3 leading-tight text-[10px] p-[3px] ">
                   {card.items.map((item, j) => (
                     <li key={j}>
                       {item.includes("(Resident Permit)") ? (
                         <>
                           Hanya Berlaku Bagi Pemegang Iqamah
                           <br />
-                          <span className="text-[13px] opacity-80">
+                          <span className="text-[11px] opacity-80">
                             (Resident Permit)
                           </span>
                         </>

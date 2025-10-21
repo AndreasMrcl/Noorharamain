@@ -15,7 +15,7 @@ const risksData = [
     imageSrc: img2,
     title: "Deportasi Makkah",
     description:
-      "Anda berisiko dikeluarkan dari Kota Makkah pada saat musim Haji",
+      "Anda berisiko dikeluarkan dari kota Makkah pada saat musim Haji",
   },
   {
     imageSrc: img3,

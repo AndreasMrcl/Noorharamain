@@ -16,7 +16,7 @@ function Warning() {
         <p className="text-xs font-medium text-[#004273] leading-tight">
           Haji itu mahal dan hanya diwajibkan bagi yang mampu.
           <br />
-          Jangan tergiur Haji dengan biaya murah namun tidak jelas alurnya.
+          Jangan tergiur haji dengan biaya murah namun tidak jelas alurnya.
         </p>
       </div>
     </>

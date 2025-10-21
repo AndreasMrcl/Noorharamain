@@ -21,7 +21,7 @@ const timelineData = [
   {
     title: "Hubungkan",
     description:
-      "Bapak/Ibu merekomendasikan brand Noor Haramain kepada masyarakat / calon jamaah dan menghubungkan calon jamaah tersebut kepada tim Noor Haramain.",
+      "Bapak/Ibu merekomendasikan brand Noor Haramain kepada masyarakat/calon jamaah dan menghubungkan calon jamaah tersebut kepada tim Noor Haramain.",
     bgColor: "bg-[#E5E5E5FF]",
     textColor: "text-black",
   },
@@ -35,7 +35,7 @@ const timelineData = [
   {
     title: "Pendaftaran & Keberangkatan",
     description:
-      "Bapak/Ibu berhak menerima Fee Marketing sebesar Rp.10.000.000,- yang dapat diterima setelah seluruh komponen pembiayaan selesai dibayarkan atau selambat-lambatnya 7 (tujuh) hari setelah ketibaan seluruh jamaah di Tanah Air dan seluruh program dinyatakan selesai.",
+      "Bapak/Ibu berhak menerima fee marketing sebesar Rp10.000.000 yang dapat diterima setelah seluruh komponen pembiayaan selesai dibayarkan atau selambat-lambatnya 7 (tujuh) hari setelah ketibaan seluruh jamaah di Tanah Air dan seluruh program dinyatakan selesai.",
     bgColor: "bg-gradient-to-r from-[#00487a] to-[#022335]",
     textColor: "text-white/90 font-light",
   },
@@ -125,7 +125,7 @@ function Partnership() {
                   <>
                     Bapak/Ibu berhak menerima{" "}
                     <strong className="font-medium">
-                      Fee Marketing sebesar Rp.10.000.000,-
+                      fee marketing sebesar Rp10.000.000{" "}
                     </strong>
                     yang dapat diterima setelah seluruh komponen pembiayaan selesai dibayarkan atau selambat-lambatnya 7 (tujuh) hari
                     setelah ketibaan seluruh jamaah di Tanah Air dan seluruh program dinyatakan selesai.
@@ -148,7 +148,7 @@ function Partnership() {
         </p>
         <h2 className="text-lg font-medium text-black mt-10">
           Saatnya Bergabung Program Kemitraan Bersama
-          <span className="text-[#00659EFF] font-bold"> Noor Haromain</span>
+          <span className="text-[#00659EFF] font-bold"> Noor Haramain</span>
         </h2>
         <div className="mt-5">
           <a href="https://api.whatsapp.com/send/?phone=6282221115772&text&type=phone_number&app_absent=0">

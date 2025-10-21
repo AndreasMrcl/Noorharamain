@@ -7,62 +7,62 @@ const faqData = [
       "Haji Dakhili merupakan program haji khusus untuk para pemegang Iqamah atau Residence Permit di Arab Saudi. Prosesnya langsung diatur oleh Kementerian Haji Saudi dan dapat diakses melalui Aplikasi Nusuk. Dengan kuota tersendiri, tentunya lebih cepat dan tanpa masa tunggu panjang seperti di Indonesia.",
   },
   {
-    question: "Apa orang Indonesia bisa ikut Haji Dakhili?",
+    question: "Apa Orang Indonesia bisa ikut Haji Dakhili?",
     answer:
-      "Bisa, dengan syarat memiliki iqamah (Resident Permit di Arab Saudi). Terdapat perusahaan / syarikah Arab Saudi yang bisa menjadi sponsor untuk jamaah dari luar negeri agar bisa mendapatkan iqamah dan kemudian mendaftar Haji Dakhili secara resmi.",
+      "Bisa, dengan syarat memiliki Iqamah (Resident Permit di Arab Saudi). Terdapat perusahaan/syarikah Arab Saudi yang bisa menjadi sponsor untuk jamaah dari luar negeri agar bisa mendapatkan Iqamah dan kemudian mendaftar Haji Dakhili secara resmi.",
   },
   {
     question: "Apakah legal dan sah?",
     answer:
-      "Sah secara syariat, karena pendaftaran dilakukan secara resmi melalui Kementerian Haji Arab Saudi. Dari sisi hukum Indonesia, program ini tidak dikelola oleh Kemenag RI, tapi tetap legal selama jamaah menggunakan dokumen resmi dari pemerintah Arab Saudi.",
+      "Sah secara syariat, karena pendaftaran dilakukan secara resmi melalui Kementerian Haji Arab Saudi. Dari sisi hukum Indonesia, program ini tidak dikelola oleh Kemenag RI, tapi tetap legal selama jamaah menggunakan dokumen resmi dari Pemerintah Arab Saudi.",
   },
   {
     question: "Apa syarat ikut Haji Dakhili?",
     answer:
-      "Utamanya harus ada Iqamah Aktif. Usia minimal 18 tahun, dan maksimal 59 tahun. Proses pengurusan dokumen dan iqamah akan dibantu oleh pihak sponsor atau perusahaan resmi Arab Saudi.",
+      "Utamanya harus ada Iqamah Aktif. Usia minimal 18 tahun, dan maksimal 59 tahun. Proses pengurusan dokumen dan Iqamah akan dibantu oleh pihak sponsor atau perusahaan resmi Arab Saudi.",
   },
   {
     question: "Apakah fasilitasnya bagus?",
     answer:
-      "Program Haji Dakhili yang ditawarkan oleh Noor Haramain seluruhnya menggunakan fasilitas terbaik seperti hotel bintang 5 di Makkah / Madinah makan 3x sehari, dan tenda VIP di Mina & Arafah.",
+      "Program Haji Dakhili yang ditawarkan oleh Noor Haramain seluruhnya menggunakan fasilitas terbaik seperti hotel bintang 5 di Makkah/Madinah, makan 3 kali sehari, dan tenda VIP di Mina dan Arafah.",
   },
   {
     question: "Apakah ada jaminan keberangkatan?",
     answer:
-      "Ya, karena kuota Haji Dakhili langsung dari sistem resmi Saudi. Jika dokumen gagal diproses, dana akan kami kembalikan sesuai ketentuan tanpa adanya potongan.",
+      "Ya, karena kuota Haji Dakhili langsung dari sistem resmi Arab Saudi. Jika dokumen gagal diproses, dana akan kami kembalikan sesuai ketentuan tanpa adanya potongan.",
   },
   {
     question:
-      "Apa bisa tetap daftar Haji Reguler/ Haji Plus di Indonesia sembari tetap ikut Haji Dakhili?",
+      "Apa bisa tetap daftar Haji Reguler/Haji Plus di Indonesia sembari tetap ikut Haji Dakhili?",
     answer:
-      "Bisa. Pendaftaran Haji Reguler / Plus tetap berjalan, Haji Dakhili memberi kesempatan untuk berangkat lebih cepat. Jadi, seluruh jamaah bisa mendapatkan keduanya.",
+      "Bisa. Pendaftaran Haji Reguler/Haji Plus tetap berjalan, Haji Dakhili memberi kesempatan untuk berangkat lebih cepat. Jadi, seluruh jamaah bisa mendapatkan keduanya.",
   },
   {
     question: "Visanya menggunakan apa ya?",
     answer:
-      "Untuk Haji Dakhili, jamaah tidak menggunakan visa haji dari Indonesia, melainkan pendaftaran resmi melalui Kementerian Haji Arab Saudi yang terhubung dengan Iqamah (Resident Permit). Jadi statusnya resmi, sah, dan izin hajinya (Tasreh) langsung dikeluarkan dan diakui oleh pemerintah Arab Saudi.",
+      "Untuk Haji Dakhili, jamaah tidak menggunakan Visa Haji dari Indonesia, melainkan pendaftaran resmi melalui Kementerian Haji Arab Saudi yang terhubung dengan Iqamah (Resident Permit). Jadi statusnya resmi, sah, dan izin hajinya (Tasreh) langsung dikeluarkan dan diakui oleh Pemerintah Arab Saudi.",
   },
   {
     question:
       "Apabila WNI yang tidak bekerja di Arab Saudi mengikuti Haji Dakhili, apakah itu artinya kami memanipulasi data?",
     answer:
-      "Tentu tidak, kami tidak memanipulasi data. Haji Dakhili adalah program resmi dari Kementerian Haji Arab Saudi yang memang diperuntukkan bagi pemegang Iqomah atau Resident Permit. Jamaah dari Indonesia dapat mengikuti program ini karena difasilitasi oleh sponsor resmi di Arab Saudi untuk mendapatkan iqamah (Resident Permit/ Izin Tinggal). Jadi seluruh proses pendaftaran berjalan sesuai aturan resmi pemerintah Arab Saudi, dan bebas dari manipulasi data.",
+      "Tentu tidak, kami tidak memanipulasi data. Haji Dakhili adalah program resmi dari Kementerian Haji Arab Saudi yang memang diperuntukkan bagi pemegang Iqamah atau Resident Permit. Jamaah dari Indonesia dapat mengikuti program ini karena difasilitasi oleh sponsor resmi di Arab Saudi untuk mendapatkan Iqamah (Resident Permit/Izin Tinggal). Jadi, seluruh proses pendaftaran berjalan sesuai aturan resmi Pemerintah Arab Saudi, dan bebas dari manipulasi data.",
   },
   {
     question: "Apakah berangkatnya menggunakan Visa Amil?",
     answer:
-      "Betul, visa amil pada dasarnya adalah izin tinggal (iqamah) untuk mereka yang bekerja di Arab Saudi. Namun dalam konteks Haji Dakhili, bagi jamaah yang tidak bekerja di Arab Saudi pun tetap dapat mengikuti program ini selama difasilitasi oleh sponsor resmi dari perusahaan / syarikah Arab Saudi untuk mendapatkan iqamah agar bisa terdaftar pada program haji melalui sistem Kementerian Haji Arab Saudi. Jadi statusnya tetap resmi, bukan manipulasi, dan prosesnya diakui secara langsung oleh pemerintah Arab Saudi.",
+      "Betul, Visa Amil pada dasarnya adalah izin tinggal (Iqamah) untuk mereka yang bekerja di Arab Saudi. Namun dalam konteks Haji Dakhili, bagi jamaah yang tidak bekerja di Arab Saudi pun tetap dapat mengikuti program ini selama difasilitasi oleh sponsor resmi dari perusahaan/syarikah Arab Saudi untuk mendapatkan Iqamah agar bisa terdaftar pada program haji melalui sistem Kementerian Haji Arab Saudi. Jadi, statusnya tetap resmi, bukan manipulasi, dan prosesnya diakui secara langsung oleh Pemerintah Arab Saudi.",
   },
   {
     question:
       "Kalau Iqamah telah berhasil didapat, apakah otomatis dapat langsung berhaji?",
     answer:
-      "Tidak, Iqamah saja tidak cukup. Supaya dapat mengakses program Haji Arab Saudi, setiap jamaah tetap harus memiliki Tasreh Haji (surat izin resmi berhaji) yang didapat dari Kementerian Haji Arab Saudi.",
+      "Tidak, Iqamah saja tidak cukup. Supaya dapat mengakses program Haji Arab Saudi, setiap jamaah tetap harus memiliki Tasreh Haji (Surat Izin Resmi Berhaji) yang didapat dari Kementerian Haji Arab Saudi.",
   },
   {
     question: "Bagaimana cara mendapatkan Tasreh Haji?",
     answer:
-      "Jamaah akan didaftarkan oleh syarikah melalui sistem resmi (Absher/ Nusuk) menggunakan iqamah aktif, barulah kemudian Kementerian Haji Arab Saudi dapat menerbitkan Tasreh Haji.",
+      "Jamaah akan didaftarkan oleh syarikah melalui sistem resmi (Absher/Nusuk) menggunakan Iqamah Aktif, barulah kemudian Kementerian Haji Arab Saudi dapat menerbitkan Tasreh Haji.",
   },
 ];
 
